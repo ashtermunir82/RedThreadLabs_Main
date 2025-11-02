@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "lightImage": "/clients/asus.png",
+    "darkImage": "/clients/asus.png",
+    "url": "asus.com"
+  },
+  {
+    "id": 2,
+    "lightImage": "/clients/bmw.png",
+    "darkImage": "/clients/bmw.png",
+    "url": "bmw.com"
+  },
+  {
+    "id": 3,
+    "lightImage": "/clients/bondiboost.png",
+    "darkImage": "/clients/bondiboost.png",
+    "url": "bondiboost.com"
+  },
+  {
+    "id": 4,
+    "lightImage": "/clients/dxb.png",
+    "darkImage": "/clients/dxb.png",
+    "url": "dxb-entertainments.com"
+  },
+  {
+    "id": 5,
+    "lightImage": "/clients/lilash.png",
+    "darkImage": "/clients/lilash.png",
+    "url": "lilash.com"
+  },
+  {
+    "id": 6,
+    "lightImage": "/clients/kroolo.png",
+    "darkImage": "/clients/kroolo.png",
+    "url": "kroolo.com"
+  },
+  {
+    "id": 7,
+    "lightImage": "/clients/beautyplayer.png",
+    "darkImage": "/clients/beautyplayer.png",
+    "url": "beautyplayers.in"
+  },
+  {
+    "id": 8,
+    "lightImage": "/clients/furniture.png",
+    "darkImage": "/clients/furniture.png",
+    "url": "furniture.com"
+  }
+]
